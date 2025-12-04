@@ -16,7 +16,7 @@ plugins {
 }
 
 val defaultCompileSdk = 33
-val defaultMinSdk = 31
+val defaultMinSdk = 24
 val defaultTargetSdk = 33
 
 android {
@@ -25,9 +25,6 @@ android {
 
     defaultConfig {
         minSdk = defaultMinSdk
-        targetSdk = defaultTargetSdk
-        versionCode = 1
-        versionName = "1.0"
     }
 
     buildFeatures {
