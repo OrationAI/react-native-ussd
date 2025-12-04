@@ -1,5 +1,5 @@
 {
-  "name": "@orationai/react-native-ussd",
+  "name": "@oration/react-native-ussd",
   "title": "React Native Ussd",
   "version": "1.0.22",
   "description": "USSD implementation for React Native",
