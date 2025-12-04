@@ -1,7 +1,7 @@
 {
   "name": "@oration/react-native-ussd",
   "title": "React Native Ussd",
-  "version": "1.0.22",
+  "version": "1.0.0",
   "description": "USSD implementation for React Native",
   "main": "index.js",
   "type": "module",
