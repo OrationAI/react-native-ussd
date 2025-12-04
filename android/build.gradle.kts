@@ -15,9 +15,9 @@ plugins {
     `maven-publish`
 }
 
-val defaultCompileSdk = 33
+val defaultCompileSdk = 35
 val defaultMinSdk = 24
-val defaultTargetSdk = 33
+val defaultTargetSdk = 35
 
 android {
     namespace = "com.isharaux.ussd"
